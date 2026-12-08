@@ -1,0 +1,6 @@
+{
+  "name": "Nota 58mm - Manfaat Digital Printing",
+  "description": "Aplikasi kasir dan cetak nota termal 58mm identik dengan penyimpanan riwayat transaksi ke database lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
